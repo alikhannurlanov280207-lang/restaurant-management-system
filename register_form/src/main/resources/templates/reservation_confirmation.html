@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Подтверждение бронирования</title>
+</head>
+<body>
+<h1>Ваш запрос на бронирование был успешно отправлен!</h1>
+
+<!-- Информация о бронировании -->
+<p><strong>Имя:</strong> <span th:text="${name}"></span></p>
+<p><strong>Телефон:</strong> <span th:text="${phone}"></span></p>
+<p><strong>Количество человек:</strong> <span th:text="${person}"></span></p>
+<p><strong>Дата бронирования:</strong> <span th:text="${reservationDate}"></span></p>
+<p><strong>Время бронирования:</strong> <span th:text="${reservationTime}"></span></p>
+<p><strong>Сообщение:</strong> <span th:text="${message}"></span></p>
+
+<!-- Подтверждение выбора блюд -->
+<h2>Ваш заказ</h2>
+<table>
+    <thead>
+    <tr>
+        <th>Название блюда</th>
+        <th>Цена (руб.)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="menu : ${selectedMenus}">
+        <td th:text="${menu.name}"></td>
+        <td th:text="${menu.price}"></td>
+    </tr>
+    </tbody>
+</table>
+
+<!-- Итоговая сумма -->
+<p><strong>Итоговая сумма:</strong> <span th:text="${totalPrice}"></span> руб.</p>
+
+<!-- Кнопка оплаты -->
+<button onclick="alert('Оплата прошла успешно!')">Оплатить картой</button>
+
+<!-- Ссылка на главную страницу ресторана -->
+<a href="/restaurant_page">Вернуться на главную страницу ресторана</a>
+</body>
+</html>

@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Полное меню</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+
+<h2 class="headline-1 section-title text-center">Полное меню</h2>
+
+<div class="menu-categories">
+    <form method="post" action="/menu/checkout">        <!-- Салаты -->
+        <h3>Салаты</h3>
+        <ul class="grid-list">
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-1.png" width="100" height="100" loading="lazy" alt="Greek Salad" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Греческий салат</a></h3>
+                            <span class="span title-2">$25.50</span>
+                        </div>
+                        <p class="card-text label-1">Помидоры, зеленый болгарский перец, нарезанный огурец, лук, оливки и сыр фета.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-2.png" width="100" height="100" loading="lazy" alt="Caesar Salad" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Цезарь</a></h3>
+                            <span class="span title-2">$20.00</span>
+                        </div>
+                        <p class="card-text label-1">Курица, салат ромейн, гренки, пармезан, соус Цезарь.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-3.png" width="100" height="100" loading="lazy" alt="Nicoise Salad" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Нисуаз</a></h3>
+                            <span class="span title-2">$22.00</span>
+                        </div>
+                        <p class="card-text label-1">Тунец, яйца, картофель, фасоль, оливки и анчоусы.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-4.png" width="100" height="100" loading="lazy" alt="Caprese Salad" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Капрезе</a></h3>
+                            <span class="span title-2">$18.00</span>
+                        </div>
+                        <p class="card-text label-1">Моцарелла, помидоры, базилик, оливковое масло, бальзамический уксус.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-5.png" width="100" height="100" loading="lazy" alt="Beet Salad" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Салат из свеклы</a></h3>
+                            <span class="span title-2">$16.50</span>
+                        </div>
+                        <p class="card-text label-1">Свекла, козий сыр, грецкие орехи, мед и оливковое масло.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-6.png" width="100" height="100" loading="lazy" alt="Avocado Salad" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Салат с авокадо</a></h3>
+                            <span class="span title-2">$14.00</span>
+                        </div>
+                        <p class="card-text label-1">Авокадо, помидоры, красный лук, лимонный сок, оливковое масло.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-7.png" width="100" height="100" loading="lazy" alt="Shrimp Salad" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Салат с креветками</a></h3>
+                            <span class="span title-2">$27.50</span>
+                        </div>
+                        <p class="card-text label-1">Креветки, авокадо, помидоры, салат ромейн, лимонный соус.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-8.png" width="100" height="100" loading="lazy" alt="Chicken Salad" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Куриный салат</a></h3>
+                            <span class="span title-2">$24.00</span>
+                        </div>
+                        <p class="card-text label-1">Курица, салат айсберг, мацони, яблоки, орехи.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-9.png" width="100" height="100" loading="lazy" alt="Asian Salad" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Азиатский салат</a></h3>
+                            <span class="span title-2">$23.00</span>
+                        </div>
+                        <p class="card-text label-1">Курица, манго, красный перец, кинза, арахис, соус из соевого соуса.</p>
+                    </div>
+                </div>
+            </li>
+        </ul>
+
+        <!-- Напитки -->
+        <h3>Напитки</h3>
+        <ul class="grid-list">
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-5.png" width="100" height="100" loading="lazy" alt="Coffee" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Кофе</a></h3>
+                            <span class="span title-2">$5.00</span>
+                        </div>
+                        <p class="card-text label-1">Классический эспрессо с молоком.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-6.png" width="100" height="100" loading="lazy" alt="Tea" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Чай</a></h3>
+                            <span class="span title-2">$3.00</span>
+                        </div>
+                        <p class="card-text label-1">Чай зеленый, черный, с ягодами.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-7.png" width="100" height="100" loading="lazy" alt="Juice" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Сок</a></h3>
+                            <span class="span title-2">$4.00</span>
+                        </div>
+                        <p class="card-text label-1">Апельсиновый, яблочный, гранатовый.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-8.png" width="100" height="100" loading="lazy" alt="Smoothie" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Смузи</a></h3>
+                            <span class="span title-2">$6.50</span>
+                        </div>
+                        <p class="card-text label-1">Банан, клубника, йогурт.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-9.png" width="100" height="100" loading="lazy" alt="Lemonade" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Лимонад</a></h3>
+                            <span class="span title-2">$5.50</span>
+                        </div>
+                        <p class="card-text label-1">Лимон, мята, мед.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-10.png" width="100" height="100" loading="lazy" alt="Milkshake" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Молочный коктейль</a></h3>
+                            <span class="span title-2">$7.00</span>
+                        </div>
+                        <p class="card-text label-1">Шоколадный или ванильный молочный коктейль.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-11.png" width="100" height="100" loading="lazy" alt="Iced Coffee" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Холодный кофе</a></h3>
+                            <span class="span title-2">$5.50</span>
+                        </div>
+                        <p class="card-text label-1">Кофе с льдом и сливками.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-12.png" width="100" height="100" loading="lazy" alt="Cocktail" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Коктейль</a></h3>
+                            <span class="span title-2">$9.00</span>
+                        </div>
+                        <p class="card-text label-1">Мохито, дайкири, пина колада.</p>
+                    </div>
+                </div>
+            </li>
+        </ul>
+
+        <!-- Закуски -->
+        <h3>Закуски</h3>
+        <ul class="grid-list">
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-8.png" width="100" height="100" loading="lazy" alt="Snack" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Брускетта</a></h3>
+                            <span class="span title-2">$10.00</span>
+                        </div>
+                        <p class="card-text label-1">Брускетта с томатами и базиликом.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-9.png" width="100" height="100" loading="lazy" alt="Bruschetta with Mozzarella" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Брускетта с моцареллой</a></h3>
+                            <span class="span title-2">$11.00</span>
+                        </div>
+                        <p class="card-text label-1">Брускетта с моцареллой, помидорами и бальзамическим уксусом.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-10.png" width="100" height="100" loading="lazy" alt="Cheese Plate" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Сырная тарелка</a></h3>
+                            <span class="span title-2">$15.00</span>
+                        </div>
+                        <p class="card-text label-1">Ассорти сыров с медом и орехами.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-11.png" width="100" height="100" loading="lazy" alt="Nachos" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Начос</a></h3>
+                            <span class="span title-2">$12.00</span>
+                        </div>
+                        <p class="card-text label-1">Тортильи, гуакамоле, сыр, сальса.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-12.png" width="100" height="100" loading="lazy" alt="Spring Rolls" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Весенние роллы</a></h3>
+                            <span class="span title-2">$9.50</span>
+                        </div>
+                        <p class="card-text label-1">Роллы с овощами и креветками, соус чили.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-13.png" width="100" height="100" loading="lazy" alt="Calamari" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Кальмары</a></h3>
+                            <span class="span title-2">$14.50</span>
+                        </div>
+                        <p class="card-text label-1">Жареные кальмары с лимонным соусом.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-14.png" width="100" height="100" loading="lazy" alt="Garlic Bread" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Чесночный хлеб</a></h3>
+                            <span class="span title-2">$8.00</span>
+                        </div>
+                        <p class="card-text label-1">Горячий хлеб с чесночным маслом и зеленью.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-15.png" width="100" height="100" loading="lazy" alt="Stuffed Mushrooms" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Фаршированные грибы</a></h3>
+                            <span class="span title-2">$13.00</span>
+                        </div>
+                        <p class="card-text label-1">Грибы с сыром, чесноком и зеленью.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-16.png" width="100" height="100" loading="lazy" alt="Fried Mozzarella" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Жареная моцарелла</a></h3>
+                            <span class="span title-2">$12.00</span>
+                        </div>
+                        <p class="card-text label-1">Жареная моцарелла с соусом маринара.</p>
+                    </div>
+                </div>
+            </li>
+        </ul>
+
+        <!-- Десерты -->
+        <h3>Десерты</h3>
+        <ul class="grid-list">
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-9.png" width="100" height="100" loading="lazy" alt="Dessert" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Тирамису</a></h3>
+                            <span class="span title-2">$15.00</span>
+                        </div>
+                        <p class="card-text label-1">Итальянский десерт с маскарпоне и какао.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-10.png" width="100" height="100" loading="lazy" alt="Chocolate Cake" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Шоколадный торт</a></h3>
+                            <span class="span title-2">$8.50</span>
+                        </div>
+                        <p class="card-text label-1">Шоколадный торт с кремом и орехами.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-11.png" width="100" height="100" loading="lazy" alt="Cheesecake" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Чизкейк</a></h3>
+                            <span class="span title-2">$9.50</span>
+                        </div>
+                        <p class="card-text label-1">Классический чизкейк с ягодами.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-12.png" width="100" height="100" loading="lazy" alt="Apple Pie" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Яблочный пирог</a></h3>
+                            <span class="span title-2">$7.00</span>
+                        </div>
+                        <p class="card-text label-1">Пирог с яблоками и корицей.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-13.png" width="100" height="100" loading="lazy" alt="Panna Cotta" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Панна котта</a></h3>
+                            <span class="span title-2">$10.00</span>
+                        </div>
+                        <p class="card-text label-1">Итальянский десерт с ванильным кремом.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-14.png" width="100" height="100" loading="lazy" alt="Fruit Salad" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Фруктовый салат</a></h3>
+                            <span class="span title-2">$6.00</span>
+                        </div>
+                        <p class="card-text label-1">Свежие фрукты с медом и мятой.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-15.png" width="100" height="100" loading="lazy" alt="Baklava" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Баклава</a></h3>
+                            <span class="span title-2">$8.00</span>
+                        </div>
+                        <p class="card-text label-1">Турецкий десерт с орехами и медом.</p>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="menu-card hover:card">
+                    <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                        <img src="/assets/images/menu-16.png" width="100" height="100" loading="lazy" alt="Brownie" class="img-cover">
+                    </figure>
+                    <div>
+                        <div class="title-wrapper">
+                            <h3 class="title-3"><a href="#" class="card-title">Брауни</a></h3>
+                            <span class="span title-2">$7.50</span>
+                        </div>
+                        <p class="card-text label-1">Шоколадный брауни с орехами и мороженым.</p>
+                    </div>
+                </div>
+            </li>
+        </ul>
+
+        <button type="submit" class="btn btn-secondary">Перейти к оплате</button>
+    </form>
+</body>
+</html>
